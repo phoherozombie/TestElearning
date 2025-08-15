@@ -3,8 +3,8 @@
 
 @push('styles')
 <!-- Pick date -->
-<link rel="stylesheet" href="{{asset('public/vendor/pickadate/themes/default.css')}}">
-<link rel="stylesheet" href="{{asset('public/vendor/pickadate/themes/default.date.css')}}">
+<link rel="stylesheet" href="{{asset('vendor/pickadate/themes/default.css')}}">
+<link rel="stylesheet" href="{{asset('vendor/pickadate/themes/default.date.css')}}">
 @endpush
 
 @section('content')
@@ -238,7 +238,7 @@
                                 </div>
                                 <div class="col-lg-6 col-md-6 col-sm-12">
                                     <div class="form-group">
-                                        <label class="form-label">পূর্বশর্ত (বাংলায়)</label>
+                                        <label class="form-label">Prerequisites</label>
                                         <textarea class="form-control"
                                             name="prerequisites_bn">{{old('prerequisites_bn',$course->prerequisites_bn)}}</textarea>
                                     </div>
@@ -339,7 +339,7 @@
                                 </div>
                                 <div class="col-lg-6 col-md-6 col-sm-12">
                                     <div class="form-group">
-                                        <label class="form-label">বিস্তারিত (বাংলায়)</label>
+                                        <label class="form-label">Details</label>
                                         <textarea class="form-control"
                                             name="courseDescription_bn">{{old('courseDescription_bn',$course->description_bn)}}</textarea>
                                     </div>
@@ -490,7 +490,7 @@
                                 </div>
                                 <div class="col-lg-6 col-md-6 col-sm-12">
                                     <div class="form-group">
-                                        <label class="form-label">পূর্বশর্ত (বাংলায়)</label>
+                                        <label class="form-label">Prerequisites</label>
                                         <textarea class="form-control"
                                             name="prerequisites_bn">{{old('prerequisites_bn',$course->prerequisites_bn)}}</textarea>
                                     </div>
@@ -567,10 +567,10 @@
 
 @push('scripts')
 <!-- pickdate -->
-<script src="{{asset('public/vendor/pickadate/picker.js')}}"></script>
-<script src="{{asset('public/vendor/pickadate/picker.time.js')}}"></script>
-<script src="{{asset('public/vendor/pickadate/picker.date.js')}}"></script>
+<script src="{{asset('vendor/pickadate/picker.js')}}"></script>
+<script src="{{asset('vendor/pickadate/picker.time.js')}}"></script>
+<script src="{{asset('vendor/pickadate/picker.date.js')}}"></script>
 
 <!-- Pickdate -->
-<script src="{{asset('public/js/plugins-init/pickadate-init.js')}}"></script>
+<script src="{{asset('js/plugins-init/pickadate-init.js')}}"></script>
 @endpush
