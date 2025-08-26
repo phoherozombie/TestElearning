@@ -13,7 +13,7 @@
                 <div class="banner-two-start">
                     <h1 class="font-title--lg">Unlock Knowledge Anywhere, Anytime with Experts.</h1>
                     <p>
-                       Our commitment is to guide you to the finest online courses, offering expert insights whenever and wherever you are.
+                        Our commitment is to guide you to the finest online courses, offering expert insights whenever and wherever you are.
                     </p>
                     <form>
                         <div class="banner-input">
@@ -36,7 +36,7 @@
             <div class="col-lg-5 order-1 order-lg-0">
                 <div class="main-banner-end">
                     <img src="{{asset('frontend/dist/images/banner/banner-image-01.png')}}" alt="image"
-                        class="img-fluid" width="515" height="700"/>
+                        class="img-fluid" width="515" height="700" />
                 </div>
             </div>
         </div>
@@ -158,8 +158,8 @@
                                             <p class="font-para--md">{{$pc?->instructor->name_en}}</p>
                                         </a>
                                         <div class="price">
-                                            <span>{{$pc->price?'VND'.$pc->price:'Free'}}</span>
-                                            <del>{{$pc->old_price?'VND'.$pc->old_price:''}}</del>
+                                            <span>{{$pc->price?'$'.$pc->price:'Free'}}</span>
+                                            <del>{{$pc->old_price?'$'.$pc->old_price:''}}</del>
                                         </div>
                                     </div>
                                     <div class="contentCard-more">
@@ -231,8 +231,8 @@
                                             <p class="font-para--md">{{$dc?->instructor->name_en}}</p>
                                         </a>
                                         <div class="price">
-                                            <span>{{$dc->price?'VND'.$dc->price:'Free'}}</span>
-                                            <del>{{$dc->old_price?'VND'.$dc->old_price:''}}</del>
+                                            <span>{{$dc->price?'$'.$dc->price:'Free'}}</span>
+                                            <del>{{$dc->old_price?'$'.$dc->old_price:''}}</del>
                                         </div>
                                     </div>
                                     <div class="contentCard-more">
@@ -301,8 +301,8 @@
                                             <p class="font-para--md">{{$dv?->instructor->name_en}}</p>
                                         </a>
                                         <div class="price">
-                                            <span>{{$dv->price?'VND'.$dv->price:'Free'}}</span>
-                                            <del>{{$dv->old_price?'VND'.$dv->old_price:''}}</del>
+                                            <span>{{$dv->price?'$'.$dv->price:'Free'}}</span>
+                                            <del>{{$dv->old_price?'$'.$dv->old_price:''}}</del>
                                         </div>
                                     </div>
                                     <div class="contentCard-more">
@@ -371,8 +371,8 @@
                                             <p class="font-para--md">{{$bc?->instructor->name_en}}</p>
                                         </a>
                                         <div class="price">
-                                            <span>{{$bc->price?'VND'.$bc->price:'Free'}}</span>
-                                            <del>{{$bc->old_price?'VND'.$bc->old_price:''}}</del>
+                                            <span>{{$bc->price?'$'.$bc->price:'Free'}}</span>
+                                            <del>{{$bc->old_price?'$'.$bc->old_price:''}}</del>
                                         </div>
                                     </div>
                                     <div class="contentCard-more">
@@ -441,8 +441,8 @@
                                             <p class="font-para--md">{{$ic?->instructor->name_en}}</p>
                                         </a>
                                         <div class="price">
-                                            <span>{{$ic->price?'VND'.$ic->price:'Free'}}</span>
-                                            <del>{{$ic->old_price?'VND'.$ic->old_price:''}}</del>
+                                            <span>{{$ic->price?'$'.$ic->price:'Free'}}</span>
+                                            <del>{{$ic->old_price?'$'.$ic->old_price:''}}</del>
                                         </div>
                                     </div>
                                     <div class="contentCard-more">
@@ -518,10 +518,13 @@
                                 stroke-linejoin="round" />
                         </svg>
                     </div>
-                    <h5 class="font-title--xs">250k online course</h5>
+                    <h5 class="font-title--xs">250k Online Courses</h5>
                     <p>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce sed commodo enim Fusce sed.
+                        Explore a vast library of over 250,000 online courses covering technology,
+                        business, design, and more. Learn at your own pace with expert instructors
+                        and up-to-date content tailored to your goals.
                     </p>
+
                 </div>
             </div>
             <div class="col-lg-4 col-md-6">
@@ -548,9 +551,11 @@
                     </div>
                     <h5 class="font-title--xs">Expert Instructors</h5>
                     <p>
-                        Vivamus interdum neque massa, eget mattis mi gravida eget. Donec et dictum justo. Vivamus
-                        interdum.
+                        Learn from industry experts and experienced educators who bring real-world
+                        knowledge into every course. Our instructors are dedicated to guiding you
+                        step by step.
                     </p>
+
                 </div>
             </div>
             <div class="col-lg-4 col-md-6">
@@ -567,9 +572,10 @@
                     </div>
                     <h5 class="font-title--xs">Lifetime Access</h5>
                     <p>
-                        Vivamus cursus libero quis lobortis mattis. Suspendisse in malesuada mi. Maecenas vel
-                        euismod turpis.
+                        Get unlimited lifetime access to all your courses and learn at your own pace,
+                        revisit lessons anytime.
                     </p>
+
                 </div>
             </div>
         </div>
@@ -592,39 +598,40 @@
                             <div class="item-text">
                                 <h6>Make Your Own Place.</h6>
                                 <p>
-                                    Fusce dictum, velit eu placerat consectetur, ante nisl auctor magna, sit amet
-                                    fringilla urna nibh a risus.
+                                    Create your personal learning space where you can set goals,
+                                    track progress, and stay motivated throughout your journey.
                                 </p>
                             </div>
                         </div>
                         <div class="learning-rules-item">
                             <div class="item-number"><span>02.</span></div>
                             <div class="item-text">
-                                <h6>Find Best Course With Better Filtter.</h6>
+                                <h6>Find the Best Course with Smart Filters.</h6>
                                 <p>
-                                    Morbi id est a risus sollicitudin maximus. Fusce lorem neque, tincidunt vel
-                                    rhoncus eget, convallis ullamcorper sem.
+                                    Discover courses that truly match your interests and career goals
+                                    using advanced search and filtering tools for a better experience.
                                 </p>
                             </div>
                         </div>
                         <div class="learning-rules-item">
                             <div class="item-number"><span>03.</span></div>
                             <div class="item-text">
-                                <h6>And Become a Master in Your Field.</h6>
+                                <h6>Become a Master in Your Field.</h6>
                                 <p>
-                                    Sed pulvinar dignissim neque, ac consectetur urna tincidunt vel. Sed congue
-                                    nulla sed tempus ultrices.
+                                    Learn from expert instructors, practice with real-world projects,
+                                    and build the skills you need to succeed and lead in your career.
                                 </p>
                             </div>
                         </div>
                     </div>
+
                     <a href="#" class="button button-lg button--primary">Start Learning</a>
                 </div>
             </div>
             <div class="col-lg-6 order-1 order-lg-0">
                 <div class="learning-rules-ends">
                     <img src="{{asset('frontend/dist/images/hero/hero-img-01.jpg')}}" alt="img"
-                        class="img-fluid rounded"/>
+                        class="img-fluid rounded" />
                     <div class="learning-rules-ends-circle">
                         <img src="{{asset('frontend/dist/images/shape/l03.png')}}" alt="shape"
                             class="img-fluid" />
@@ -858,12 +865,14 @@
         <div class="row mb-40">
             <div class="col-lg-6 mx-auto text-center brands-area-two-heading">
                 <h4>
-                    Over 30,000+ Schools & College Learning With Us.
+                    Over 30,000+ Schools & Colleges Learning With Us.
                 </h4>
                 <p>
-                    Proin euismod elementum dolor, non iaculis velit mollis sed. In eleifend urna sit amet purus
-                    congue.
+                    More than 30,000 schools and colleges worldwide trust our platform to enhance
+                    teaching and learning. We provide modern tools, engaging resources, and
+                    reliable support to help educators and students achieve success together.
                 </p>
+
             </div>
         </div>
         <div class="row">
@@ -1067,13 +1076,15 @@
                     <div class="main-text">
                         <h6 class="font-title--sm">Become an Instructor</h6>
                         <p>
-                            Praesent ultricies nulla ac congue bibendum. Aliquam tempor euismod purus posuere
-                            gravida. Praesent augue sapien, vulputate eu imperdiet eget, tempor at enim.
+                            Share your knowledge with thousands of learners around the world.
+                            As an Eduguard instructor, you’ll have the tools to create engaging courses,
+                            inspire students, and grow your personal brand while earning income.
                         </p>
                         <div class="text-center">
                             <a href="become-instructor.html" class="green-btn">Apply as Instructor</a>
                         </div>
                     </div>
+
                 </div>
             </div>
             <div class="col-lg-6">
@@ -1085,13 +1096,18 @@
                     <div class="main-text">
                         <h6 class="font-title--sm">Use Eduguard For Business</h6>
                         <p>
-                            Praesent ultricies nulla ac congue bibendum. Aliquam tempor euismod purus posuere
-                            gravida. Praesent augue sapien, vulputate eu imperdiet eget, tempor at enim.
+                            Empower your workforce with Eduguard. Our platform helps organizations
+                            streamline training, boost team performance, and maintain consistent
+                            learning across every department. With smart tools and seamless integration,
+                            professional development becomes simple, scalable, and impactful for
+                            businesses of any size.
                         </p>
                         <div class="text-center">
                             <a href="#" class="green-btn">Get Eduguard For Business</a>
                         </div>
                     </div>
+
+
                 </div>
             </div>
         </div>
@@ -1107,11 +1123,12 @@
         <div class="row">
             <div class="col-lg-8 mx-auto">
                 <div class="newsletter-area">
-                    <h4>Subscribe our Newsletter</h4>
+                    <h4>Subscribe to Our Newsletter</h4>
                     <p class="mt-2 mb-lg-4 mb-3">
-                        Duis posuere maximus arcu eu tincidunt. Nam rutrum, nibh vitae tempus venenatis, ex tortor
-                        ultricies magna, et faucibus magna eros quis arcu.
+                        Stay updated with the latest courses, learning tips, and exclusive offers.
+                        Join our newsletter and never miss an update from Eduguard.
                     </p>
+
                     <form>
                         <div class="input-group">
                             <input type="email" class="form-control border-lowBlack" placeholder="Your email" />
@@ -1132,11 +1149,11 @@
 
 <script>
     function drop() {
-                    const dropBox = document.querySelector(".categoryDrop");
-                    const arrow = document.querySelector(".select-button button svg");
-                    arrow.classList.toggle("appear");
-                    dropBox.classList.toggle("appear");
-                }
+        const dropBox = document.querySelector(".categoryDrop");
+        const arrow = document.querySelector(".select-button button svg");
+        arrow.classList.toggle("appear");
+        dropBox.classList.toggle("appear");
+    }
 </script>
 
 @endpush

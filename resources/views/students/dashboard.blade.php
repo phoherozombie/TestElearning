@@ -121,10 +121,11 @@
                                     <div class="col-md-6 col-12 mx-auto text-center">
                                         <h5 class="font-title--sm">Invest in your career with Us</h5>
                                         <p class="my-4 font-para--lg">
-                                            Duis posuere maximus arcu eu tincidunt. Nam rutrum, nibh vitae tempus
-                                            venenatis, ex tortor ultricies
-                                            magna, et faucibus magna eros quis arcu.
+                                            Take the next step in your professional journey. With expert-led courses,
+                                            practical skills, and lifelong learning opportunities, we help you build
+                                            the confidence and knowledge to advance your career and achieve lasting success.
                                         </p>
+
                                         <a href="{{route('searchCourse')}}"
                                             class="button button-md button--primary">Let’s Go</a>
                                     </div>
@@ -502,12 +503,12 @@
                                                     <h6>
                                                         <a href="#">{{$data->title_en}}</a>
                                                     </h6>
-                                                    <p> By 
+                                                    <p> By
                                                         <a href="#">
-                                                         {{$data->instructor}}</a>
+                                                            {{$data->instructor}}</a>
                                                     </p>
                                                 </div>
-                                                <p class="ms-2">{{$data->price?('VND'.$data->price):'Free'}}</p>
+                                                <p class="ms-2">{{$data->price?('$'.$data->price):'Free'}}</p>
                                             </div>
                                         </div>
                                         @endforeach

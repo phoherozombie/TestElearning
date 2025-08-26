@@ -127,7 +127,7 @@
                         <div class="dropdown user-image ms-3" id="imageDropdown">
                             <a href="{{route('studentdashboard')}}" onclick="toggleDropdown(event)">
                                 <img src="{{asset('uploads/students/'.request()->session()->get('image'))}}"
-                                    alt="Student Profile" height="48" width="48"/>
+                                    alt="Student Profile" height="48" width="48" />
                             </a>
                             <div class="dropdown-content">
                                 <a href="{{route('student_profile')}}">Profile</a>
@@ -301,9 +301,10 @@
                                 class="img-fluid" />
                         </div>
                         <p>
-                            Duis posuere maximus arcu eu tincidunt. Nam rutrum, nibh vitae tempus venenatis, ex tortor
-                            ultricies magna.
+                            Empowering learners and educators worldwide with trusted resources
+                            and innovative tools for a brighter future.
                         </p>
+
                         <div class="footer__wrapper_social d-none d-lg-block">
                             <ul>
                                 <li>
@@ -477,7 +478,7 @@
             <div class="container">
                 <div class="footer__bottom-content">
                     <div class="footer__bottom_copyright">
-                        <p>© 2021 - Eduguard. All rights reserved</p>
+                        <p>© 2025 - Eduguard. All rights reserved</p>
                     </div>
                     <div class="footer__bottom_topbutton">
                         <a href="#">
@@ -510,9 +511,9 @@
             event.preventDefault();
             var dropdown = document.getElementById('imageDropdown');
             dropdown.classList.toggle('active');
-    
+
             // Close the dropdown when clicking somewhere else on the page
-            document.body.addEventListener('click', function (e) {
+            document.body.addEventListener('click', function(e) {
                 if (!dropdown.contains(e.target)) {
                     dropdown.classList.remove('active');
                 }
@@ -524,18 +525,18 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.css" />
     <script>
-        @if(Session::has('success'))  
-        				toastr.success("{{ Session::get('success') }}");  
-        		@endif  
-        		@if(Session::has('info'))  
-        				toastr.info("{{ Session::get('info') }}");  
-        		@endif  
-        		@if(Session::has('warning'))  
-        				toastr.warning("{{ Session::get('warning') }}");  
-        		@endif  
-        		@if(Session::has('error'))  
-        				toastr.error("{{ Session::get('error') }}");  
-        		@endif  
+        @if(Session::has('success'))
+        toastr.success("{{ Session::get('success') }}");
+        @endif
+        @if(Session::has('info'))
+        toastr.info("{{ Session::get('info') }}");
+        @endif
+        @if(Session::has('warning'))
+        toastr.warning("{{ Session::get('warning') }}");
+        @endif
+        @if(Session::has('error'))
+        toastr.error("{{ Session::get('error') }}");
+        @endif
     </script>
 
     @stack('scripts')

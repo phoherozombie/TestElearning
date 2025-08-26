@@ -1,6 +1,5 @@
 # Online Learning Management System (eLearning Platform with Laravel)
 
-![Project Banner](link-to-banner-image)
 
 ## Introduction
 

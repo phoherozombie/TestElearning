@@ -67,7 +67,7 @@
                                 </div>
                                 <div class="col-lg-6 col-md-6 col-sm-12">
                                     <div class="form-group">
-                                        <label class="form-label">টাইটেল (বাংলায়)</label>
+                                        <label class="form-label">Title</label>
                                         <input type="text" class="form-control" name="courseTitle_bn"
                                             value="{{old('courseTitle_bn',$course->title_bn)}}">
                                     </div>
@@ -84,7 +84,7 @@
                                 </div>
                                 <div class="col-lg-6 col-md-6 col-sm-12">
                                     <div class="form-group">
-                                        <label class="form-label">বিস্তারিত (বাংলায়)</label>
+                                        <label class="form-label">Details</label>
                                         <textarea class="form-control"
                                             name="courseDescription_bn">{{old('courseDescription_bn',$course->description_bn)}}</textarea>
                                     </div>
@@ -322,7 +322,7 @@
                                 </div>
                                 <div class="col-lg-6 col-md-6 col-sm-12">
                                     <div class="form-group">
-                                        <label class="form-label">টাইটেল (বাংলায়)</label>
+                                        <label class="form-label">Title</label>
                                         <input type="text" class="form-control" name="courseTitle_bn"
                                             value="{{old('courseTitle_bn',$course->title_bn)}}">
                                     </div>

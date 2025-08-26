@@ -83,7 +83,7 @@
                                                 </li>
                                                 <li class="list-group-item px-0 d-flex justify-content-between">
                                                     <span class="mb-0">Price :</span>
-                                                    <strong>{{$d->price?'VND'.$d->price:'Free'}}</strong>
+                                                    <strong>{{$d->price?'$'.$d->price:'Free'}}</strong>
                                                 </li>
                                                 <li class="list-group-item px-0 d-flex justify-content-between">
                                                     <span class="mb-0">Status :</span>

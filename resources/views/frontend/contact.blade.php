@@ -36,17 +36,20 @@
                 <div class="hero__content-info">
                     <h2 class="font-title--md mb-0">Our Branches</h2>
                     <p class="font-para--lg">
-                        Mauris eu fringilla lorem. Phasellus a sem nisl. Sed tempor arcu ac condimentum molestie. Morbi
-                        ullamcorper eleifend scelerisque. Aliquam venenatis eros elementum felis tincidunt scelerisque.
+                        We have expanded our presence to multiple locations to better serve our clients.
+                        Each branch is built with the same commitment to quality, innovation,
+                        and customer satisfaction. No matter where you are, our team is ready
+                        to provide dedicated support and reliable solutions.
                     </p>
+
                     <ul class="hero__content-location">
                         <li>
                             <span><i class="fas fa-map-marker-alt fa-2x"></i></span>
-                            <p>Chikago, USA</p>
+                            <p>Chicago, USA</p>
                         </li>
                         <li>
                             <span><i class="fas fa-map-marker-alt fa-2x"></i></span>
-                            <p>Mumbai, India</p>
+                            <p>Da Nang, Vietnam</p>
                         </li>
                         <li>
                             <span><i class="fas fa-map-marker-alt fa-2x"></i></span>
@@ -68,7 +71,7 @@
             <div class="col-lg-5 pe-lg-4 position-relative mb-4 mb-lg-0">
                 <div class="contact-feature d-flex align-items-center">
                     <div class="contact-feature-icon primary-bg">
-                     <i class="fas fa-map-marked-alt fa-2x"></i>
+                        <i class="fas fa-map-marked-alt fa-2x"></i>
                     </div>
                     <div class="contact-feature-text">
                         <h6>Address</h6>
@@ -89,11 +92,11 @@
 
                 <div class="contact-feature d-flex align-items-center">
                     <div class="contact-feature-icon success-bg">
-                       <i class="fas fa-phone-alt fa-2x"></i>
+                        <i class="fas fa-phone-alt fa-2x"></i>
                     </div>
                     <div class="contact-feature-text">
                         <h6>Phone</h6>
-                        <h5>+1202-555-0621</h5>
+                        <h5>+84389783888</h5>
                     </div>
                 </div>
                 <img src="{{asset('frontend/dist/images/shape/dots/dots-img-03.png')}}" alt="Shape"

@@ -40,14 +40,14 @@
                 <div class="about-intro__textContent">
                     <h2 class="font-title--md mb-3">A Great Place to Grow.</h2>
                     <p class="mt-2 mt-lg-1 mb-2 mb-lg-4 text-secondary">
-                        Vestibulum efficitur accumsan sapien ut lacinia. Sed euismod ullamcorper rhoncus. Phasellus
-                        interdum rutrum nisi ut lacinia. Nulla et sapien at turpis viverra. Cras odio ex, posuere id
-                        est
-                        et, viverra
-                        condimentum felis
+                        Our company provides an environment where creativity, learning,
+                        and innovation thrive. We believe that growth comes from
+                        continuous improvement and a strong commitment to excellence.
                     </p>
                     <p class="text-secondary">
-                        congue quis non odio. Aliquam sem ligula, commodo quis ipsum mattis, lacinia cursus magna.
+                        Whether you are a client, a partner, or part of our team,
+                        we aim to create opportunities that inspire progress and
+                        build lasting success together.
                     </p>
                 </div>
             </div>
@@ -64,11 +64,11 @@
                 <div class="about-feature dark-feature">
                     <h5 class="text-white font-title--sm">Who We Are</h5>
                     <p class="text-lowblack">
-                        Suspendisse potenti. Pellentesque augue ligula, dictum at pretium eu, fermentum sit amet
-                        risus.
-                        Maecenas congue feugiat libero, sed euismod urna congue eleifend. Maecenas et gravida felis.
-                        Vivamus iaculis
-                        tellus sit amet egestas luctus. Phasellus urna eros.
+                        We are a passionate team dedicated to creating meaningful digital solutions.
+                        With expertise in technology, design, and strategy, we help businesses grow
+                        and connect with their audiences in impactful ways. Our culture values
+                        innovation, collaboration, and long-term partnerships with our clients that inspire lasting change.
+
                     </p>
                 </div>
             </div>
@@ -76,11 +76,11 @@
                 <div class="about-feature">
                     <h5 class="font-title--sm">Our Mission</h5>
                     <p class="text-secondary">
-                        Maecenas consectetur ultrices tortor, eget efficitur tortor finibus at. Sed convallis
-                        efficitur
-                        turpis, eget dapibus magna. Nam euismod lacus ac nulla vehicula aliquam.Curabitur efficitur
-                        vehicula sagittis.
-                        Cras convallis tellus ac quam efficitur viverra. Maecenas consectetur
+                        Our mission is to empower organizations through innovative solutions and
+                        human-centered design. We strive to deliver high-quality services that
+                        combine creativity and technology, enabling businesses to achieve sustainable
+                        growth. Every project we take on is guided by a commitment to excellence,
+                        trust, and measurable impact.
                     </p>
                 </div>
             </div>
@@ -97,13 +97,14 @@
                 <div class="col-lg-6 mx-auto text-center">
                     <div class="brands__titleContent">
                         <h5 class="mb-2 dark-text font-title--sm">
-                            Over 30,000+ Schools & College Learning With Us.
+                            Over 30,000+ Schools & Colleges Learning With Us.
                         </h5>
                         <p class="font-para--lg">
-                            Proin euismod elementum dolor, non iaculis velit mollis sed. In eleifend urna sit amet
-                            purus
-                            congue.
+                            Trusted by more than 30,000 schools and colleges worldwide, Eduguard provides
+                            innovative tools and resources that make learning more engaging and effective.
+                            We are proud to support educators and students in building a brighter future.
                         </p>
+
                     </div>
                 </div>
             </div>
